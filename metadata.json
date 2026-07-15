@@ -1,0 +1,8 @@
+{
+  "name": "THE OLD GALLARY Restro Cafe",
+  "description": "An ultra-premium, luxury responsive review and showcase website for The Old Gallery Restro Cafe, Malda. Designed with gold, black, and deep red elements to drive direct table-side Google Reviews and customer engagement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THE OLD GALLARY Restro Cafe | Premium Fine Dining & Reviews</title>
+    
+    <!-- SEO Optimization -->
+    <meta name="description" content="Experience the ultra-premium luxury of THE OLD GALLARY Restro Cafe in Malda, West Bengal. Savour delicious gourmet food, exquisite drinks, and unmatched five-star ambience." />
+    <meta name="keywords" content="The Old Gallery, Restro Cafe, Malda Restro, Malda Cafe, West Bengal Cafe, Luxury Restaurant, Google Review, Fine Dining Malda" />
+    <meta name="author" content="THE OLD GALLARY Restro Cafe" />
+    
+    <!-- Preconnect to Google Fonts for faster typography loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Preload Critical LCP Hero Background Image -->
+    <link rel="preload" as="image" href="/src/assets/images/luxury_cafe_interior_1784132742676.webp" type="image/webp" fetchpriority="high" />
+
+    <!-- Styles & Fonts loaded via Vite index.css (processed Tailwind v4) -->
+    <link rel="stylesheet" href="/src/index.css" />
+  </head>
+  <body class="bg-luxury-dark text-gray-200 antialiased overflow-hidden select-none">
+
+    <!-- Scroll Progress Indicator Bar -->
+    <div class="fixed top-0 left-0 w-full h-[3px] bg-gold-500/10 z-50">
+      <div id="scroll-progress-indicator" class="h-full w-0 bg-gradient-to-r from-luxury-red via-gold-400 to-gold-bright transition-all duration-75"></div>
+    </div>
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+         LOADING SCREEN SECTION
+         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+    <div id="luxury-loader" class="fixed inset-0 bg-luxury-dark z-50 flex flex-col items-center justify-center transition-opacity duration-700 ease-in-out">
+      <!-- Decorative radial glowing spotlight behind emblem -->
+      <div class="absolute w-[300px] h-[300px] rounded-full bg-gradient-to-r from-luxury-red-dark/20 to-gold-700/20 blur-[80px] -z-10 animate-pulse"></div>
+      
+      <!-- Luxury Emblem & Brand Title -->
+      <div class="text-center px-4">
+        <!-- Logo circular emblem -->
+        <div class="mx-auto w-24 h-24 mb-6 rounded-full border-2 border-gold-500/40 flex items-center justify-center bg-black/80 shadow-[0_0_35px_rgba(197,160,89,0.3)] relative overflow-hidden sweep-container">
+          <img src="https://lh3.googleusercontent.com/d/1nF6bEuXnM0KMETB8rtLQ4JCuYJ6nwsja" alt="The Old Gallery Logo" class="w-full h-full object-cover rounded-full p-0.5" referrerPolicy="no-referrer" />
+          <div class="absolute inset-0 bg-gradient-to-r from-transparent via-gold-500/20 to-transparent -translate-x-full hover:animate-shimmer"></div>
+        </div>
+        
+        <!-- Elegant Loader Brand Header matching Hero Typography -->
+        <h1 class="font-serif text-3xl md:text-4xl font-black tracking-normal leading-none mb-4">
+          <span class="block text-gold-gradient tracking-[0.1em] font-extrabold italic drop-shadow-[0_2px_10px_rgba(197,160,89,0.3)]">THE OLD</span>
+          <span class="block mt-1 font-serif text-gold-red-gradient tracking-wide scale-y-95 transform font-black drop-shadow-[0_3px_15px_rgba(124,26,26,0.4)]">GALLARY</span>
+          <span class="block mt-2 font-serif text-gray-100 text-sm md:text-base tracking-[0.3em] font-semibold uppercase">RESTRO CAFE</span>
+        </h1>
+        
+        <!-- Luxury Progress Container -->
+        <div class="w-[240px] md:w-[320px] h-[2px] bg-gray-900/80 rounded-full overflow-hidden mx-auto relative mt-8">
+          <div id="loader-progress-bar" class="h-full w-0 bg-gradient-to-r from-luxury-red via-gold-400 to-gold-bright rounded-full transition-all duration-100 relative">
+            <!-- Light Glow Tip -->
+            <div class="absolute right-0 top-0 h-full w-4 bg-white/60 blur-[3px]"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+         STICKY GLASS NAVIGATION BAR
+         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+    <nav id="luxury-navbar" class="fixed top-0 left-0 w-full z-40 py-5 bg-transparent transition-all duration-500">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
+        <!-- Left Side: Brand Logo & Title -->
+        <a href="#hero" class="flex items-center space-x-3 group">
+          <div class="w-10 h-10 rounded-full border border-gold-500/30 flex items-center justify-center bg-black/60 group-hover:border-gold-500/70 transition-all duration-500 shadow-[0_0_15px_rgba(197,160,89,0.15)] overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/d/1nF6bEuXnM0KMETB8rtLQ4JCuYJ6nwsja" alt="The Old Gallery Logo" class="w-full h-full object-cover rounded-full" referrerPolicy="no-referrer" />
+          </div>
+          <div class="flex flex-col">
+            <span class="font-serif text-sm font-bold text-gold-gradient tracking-[0.18em] uppercase">THE OLD GALLERY</span>
+            <span class="text-[8px] font-sans text-gold-500/70 tracking-[0.3em] uppercase font-medium">RESTRO CAFE</span>
+          </div>
+        </a>
+
+        <!-- Middle: Nav Links (Hidden on small mobile, beautiful visual desktop flow) -->
+        <div class="hidden md:flex items-center space-x-8 text-xs tracking-widest uppercase font-medium">
+          <a href="#experience" class="nav-link text-gray-400 hover:text-gold-400 transition-all duration-300">Experience</a>
+          <a href="#review" class="nav-link text-gray-400 hover:text-gold-400 transition-all duration-300">Review Us</a>
+          <a href="#contact" class="nav-link text-gray-400 hover:text-gold-400 transition-all duration-300">Contact</a>
+        </div>
+
+        <!-- Right Side: Contact CTA -->
+        <div class="flex items-center">
+          <a href="tel:08101451153" class="btn-luxury px-4 py-2 rounded-full text-[10px] md:text-xs tracking-widest text-gold-400 uppercase font-semibold bg-gold-500/5 group flex items-center space-x-1.5 transition-all">
+            <svg class="w-3.5 h-3.5 text-gold-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+            </svg>
+            <span class="hidden sm:inline">Call Table-side</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Ambient Spotlights for page backdrop -->
+    <div class="fixed inset-0 bg-gradient-radial-spots pointer-events-none -z-10"></div>
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+         6. ⭐⭐⭐ BIG GOOGLE REVIEW SECTION ⭐⭐⭐
+         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+    <section id="review" class="pt-28 md:pt-36 pb-24 px-6 relative overflow-hidden">
+      <!-- Intense Glowing Background elements to frame the core visual attraction -->
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[450px] md:w-[650px] h-[450px] md:h-[650px] rounded-full bg-gradient-to-r from-gold-500/20 via-luxury-red/20 to-transparent blur-[120px] pointer-events-none -z-10"></div>
+      
+      <!-- Horizontal subtle glowing separators -->
+      <div class="glow-line-horizontal mb-8"></div>
+
+      <!-- Core Review Containment Card -->
+      <div class="max-w-4xl mx-auto text-center reveal reveal-blur">
+        
+        <!-- Luxury Glowing Box Wrapper -->
+        <div class="glass-panel-heavy pt-8 pb-12 px-6 md:pt-12 md:pb-16 md:px-16 rounded-3xl border-2 border-gold-500/35 shadow-[0_20px_60px_rgba(197,160,89,0.25)] relative overflow-hidden sweep-container">
+          
+          <!-- Continuous shining border decorative flare -->
+          <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-gold-bright to-transparent animate-pulse"></div>
+          
+          <!-- Golden Stars with Pulsing Animation -->
+          <div class="flex justify-center space-x-2.5 text-3xl md:text-5xl text-gold-400 mb-6 animate-pulse">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+
+          <!-- Big Captivating Headers -->
+          <h2 class="font-serif text-3xl sm:text-4xl md:text-5xl font-black text-gold-gradient tracking-wider uppercase mb-3 leading-tight">
+            LOVE YOUR EXPERIENCE?
+          </h2>
+          
+          <div class="w-24 h-[1px] bg-gradient-to-r from-transparent via-gold-400 to-transparent mx-auto mb-4"></div>
+
+          <p class="font-serif text-lg md:text-xl font-medium text-white tracking-wide leading-relaxed max-w-2xl mx-auto mb-3">
+            Your review means everything to us.
+          </p>
+          
+          <p class="font-sans text-xs md:text-sm text-gray-300 tracking-widest uppercase font-light max-w-xl mx-auto leading-relaxed mb-8">
+            It helps our family-run restaurant grow and serve you even better. Share your experience with the world instantly.
+          </p>
+
+          <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+               CRITICAL MASSIVE GOLDEN REVIEW BUTTON
+               ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+          <div class="max-w-md mx-auto">
+            <!-- 
+              DEVELOPER COMMENT FOR REAL REVIEW URL:
+              Simply replace the 'href' URL below with your real Google business page review trigger link.
+              For example: 'https://g.page/r/your-custom-id/review' or 'https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID'
+            -->
+            <a href="https://www.google.com/maps/place/Old+Gallery/@25.0100895,88.1355712,17z/data=!4m8!3m7!1s0x39fafdc96a342c2b:0x6c8ecf12f173fa0b!8m2!3d25.0100895!4d88.1355712!9m1!1b1!16s%2Fg%2F11v3rg7xvh?entry=ttu&g_ep=EgoyMDI2MDcxMi4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-ripple block w-full py-5 px-8 bg-gradient-to-r from-gold-bright via-gold-400 to-gold-600 text-luxury-dark font-sans text-xs md:text-sm tracking-[0.25em] font-black rounded-xl shadow-[0_15px_40px_rgba(197,160,89,0.5)] hover:shadow-[0_25px_60px_rgba(197,160,89,0.7)] transition-all duration-300 hover:scale-104 uppercase relative pulse-gold floating shimmer-infinite">
+              ★★★★★ Leave a Google Review
+            </a>
+          </div>
+
+          <!-- Subtle subtext indicator -->
+          <p class="mt-6 font-mono text-[9px] text-gold-500/60 tracking-[0.2em] uppercase font-light">
+            Opens instantly in Google Reviews • Takes less than 1 minute
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+         1. PREMIUM HERO SECTION
+         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden py-24 px-6">
+      <!-- Parallax Background Layer -->
+      <div class="absolute inset-0 z-0">
+        <div id="hero-parallax-bg" class="hero-bg" style="background-image: linear-gradient(180deg, rgba(5, 5, 5, 0.4) 0%, rgba(5, 5, 5, 0.85) 100%), url('/src/assets/images/luxury_cafe_interior_1784132742676.webp');"></div>
+      </div>
+
+      <!-- Particle Overlay Container -->
+      <div class="particle-container"></div>
+
+      <!-- Hero Content -->
+      <div class="max-w-4xl mx-auto text-center z-10 relative reveal reveal-blur">
+        
+        <!-- Luxury Glowing Box Wrapper matching Review Box -->
+        <div class="glass-panel-heavy pt-8 pb-12 px-6 md:pt-12 md:pb-16 md:px-16 rounded-3xl border-2 border-gold-500/35 shadow-[0_20px_60px_rgba(197,160,89,0.25)] relative overflow-hidden sweep-container">
+          
+          <!-- Continuous shining border decorative flare -->
+          <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-gold-bright to-transparent animate-pulse"></div>
+
+          <!-- Elegant Circular Logo Badge -->
+          <div class="mx-auto w-24 h-24 mb-6 rounded-full border-2 border-gold-500/40 flex items-center justify-center bg-black/80 shadow-[0_0_35px_rgba(197,160,89,0.3)] relative overflow-hidden sweep-container">
+            <img src="https://lh3.googleusercontent.com/d/1nF6bEuXnM0KMETB8rtLQ4JCuYJ6nwsja" alt="The Old Gallery Logo" class="w-full h-full object-cover rounded-full p-0.5" referrerPolicy="no-referrer" />
+            <!-- Dynamic gold sweep shine effect -->
+            <div class="absolute inset-0 bg-gradient-to-r from-transparent via-gold-500/20 to-transparent -translate-x-full hover:animate-shimmer"></div>
+          </div>
+
+          <!-- Welcome label / Subtitle -->
+          <div class="inline-flex items-center space-x-3 mb-6 bg-black/40 border border-gold-500/15 px-4 py-1.5 rounded-full shadow-[0_4px_15px_rgba(0,0,0,0.5)]">
+            <span class="w-1.5 h-1.5 rounded-full bg-gold-400 animate-ping"></span>
+            <span class="text-[10px] md:text-xs font-medium tracking-[0.25em] text-gold-400 uppercase">AN UNFORGETTABLE SENSORY JOURNEY</span>
+          </div>
+
+          <!-- Big Animated Brand Header -->
+          <h1 class="font-serif text-5xl sm:text-6xl md:text-7xl font-black tracking-normal leading-none mb-6">
+            <span class="block text-gold-gradient tracking-[0.1em] font-extrabold italic drop-shadow-[0_2px_15px_rgba(197,160,89,0.4)]">THE OLD</span>
+            <span class="block mt-3 font-serif text-gold-red-gradient tracking-wide scale-y-95 transform font-black drop-shadow-[0_4px_25px_rgba(124,26,26,0.6)]">GALLARY</span>
+            <span class="block mt-3 font-serif text-gray-100 text-2xl sm:text-3xl md:text-4xl tracking-[0.2em] font-semibold">RESTRO CAFE</span>
+          </h1>
+
+          <!-- High-end Tagline -->
+          <p class="font-sans text-xs sm:text-sm md:text-base text-gray-300 tracking-[0.35em] max-w-2xl mx-auto leading-relaxed mb-6 font-light">
+            A Symphony of Timeless Heritage, Cozy Ambiance, and Exquisite Culinary Artistry.
+          </p>
+
+          <!-- Opening Hours Badge -->
+          <div class="inline-flex items-center space-x-2 bg-gold-500/10 border border-gold-500/20 px-4 py-1.5 rounded-full mb-10 shadow-[0_4px_15px_rgba(197,160,89,0.1)]">
+            <svg class="w-3.5 h-3.5 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            <span class="text-[10px] font-mono tracking-widest text-gold-400 uppercase">OPEN DAILY: 12:00 PM TO 10:00 PM</span>
+          </div>
+
+          <!-- CTA Buttons with premium interactions -->
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4 max-w-md mx-auto">
+            <!-- Main Google Review Action -->
+            <a href="https://www.google.com/maps/place/Old+Gallery/@25.0100895,88.1355712,17z/data=!4m8!3m7!1s0x39fafdc96a342c2b:0x6c8ecf12f173fa0b!8m2!3d25.0100895!4d88.1355712!9m1!1b1!16s%2Fg%2F11v3rg7xvh?entry=ttu&g_ep=EgoyMDI2MDcxMi4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-ripple w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-gold-700 via-gold-500 to-gold-600 text-luxury-dark font-sans text-xs tracking-[0.2em] font-bold rounded-full shadow-[0_10px_30px_rgba(197,160,89,0.35)] hover:shadow-[0_15px_40px_rgba(197,160,89,0.5)] transition-all duration-300 hover:scale-102 uppercase flex items-center justify-center space-x-2 relative group shimmer-infinite">
+              <span>Leave a 5★ Review</span>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
+              </svg>
+            </a>
+
+            <!-- Secondary Menu/Experience CTA -->
+            <a href="#experience" class="btn-luxury w-full sm:w-auto px-8 py-4 bg-black/60 backdrop-blur-md rounded-full text-xs tracking-[0.2em] font-medium text-gold-400 uppercase flex items-center justify-center space-x-2">
+              <span>Discover Experience</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+
+
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+         5. CUSTOMER EXPERIENCE SECTION
+         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+    <section id="experience" class="py-24 bg-black/40 relative">
+      <div class="max-w-7xl mx-auto px-6 md:px-12">
+        
+        <!-- Section Header -->
+        <div class="text-center mb-16 reveal reveal-fade-up">
+          <span class="font-sans text-[10px] text-gold-500 tracking-[0.4em] uppercase block mb-3 font-semibold">PATRON REVIEWS</span>
+          <h2 class="font-serif text-3xl md:text-5xl font-bold text-white tracking-wide">Customer Experience</h2>
+          <div class="w-16 h-[1.5px] bg-gold-500 mx-auto mt-4"></div>
+        </div>
+
+        <!-- Testimonial Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <!-- Testimonial 1 -->
+          <div class="reveal reveal-fade-up delay-100 glass-panel p-8 rounded-2xl border border-gold-500/5 hover:border-gold-500/20 transition-all duration-500 flex flex-col justify-between relative shadow-xl">
+            <div>
+              <!-- Stars -->
+              <div class="flex items-center space-x-1 mb-4 text-gold-400">
+                <span class="text-lg">★</span><span class="text-lg">★</span><span class="text-lg">★</span><span class="text-lg">★</span><span class="text-lg">★</span>
+              </div>
+              <p class="font-sans text-xs md:text-sm text-gray-300 leading-relaxed font-light italic mb-6">
+                "Absolutely outstanding! The Old Gallery is by far the finest restaurant in Malda. The interior design is incredibly gorgeous, and the signature mocktail with smoke is simply magical! Highly recommended."
+              </p>
+            </div>
+            <div class="border-t border-gray-900/80 pt-4 flex items-center space-x-3">
+              <div class="w-9 h-9 rounded-full bg-gold-500/10 border border-gold-500/20 flex items-center justify-center font-serif text-sm font-bold text-gold-gradient">
+                A
+              </div>
+              <div>
+                <span class="block text-xs font-serif font-bold text-white tracking-wide">Amir Hamza</span>
+                <span class="text-[9px] tracking-widest text-gold-500/70 uppercase">Local Guide</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="reveal reveal-fade-up delay-200 glass-panel p-8 rounded-2xl border border-gold-500/5 hover:border-gold-500/20 transition-all duration-500 flex flex-col justify-between relative shadow-xl">
+            <div>
+              <div class="flex items-center space-x-1 mb-4 text-gold-400">
+                <span class="text-lg">★</span><span class="text-lg">★</span><span class="text-lg">★</span><span class="text-lg">★</span><span class="text-lg">★</span>
+              </div>
+              <p class="font-sans text-xs md:text-sm text-gray-300 leading-relaxed font-light italic mb-6">
+                "The burrata pizza is fresh and has an authentic woodfired crust that melts in the mouth. We scanned the table QR code and were so impressed by the fast service and the luxury atmosphere. Truly five star!"
+              </p>
+            </div>
+            <div class="border-t border-gray-900/80 pt-4 flex items-center space-x-3">
+              <div class="w-9 h-9 rounded-full bg-gold-500/10 border border-gold-500/20 flex items-center justify-center font-serif text-sm font-bold text-gold-gradient">
+                S
+              </div>
+              <div>
+                <span class="block text-xs font-serif font-bold text-white tracking-wide">Sreeja Paul</span>
+                <span class="text-[9px] tracking-widest text-gold-500/70 uppercase">Patron</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="reveal reveal-fade-up delay-300 glass-panel p-8 rounded-2xl border border-gold-500/5 hover:border-gold-500/20 transition-all duration-500 flex flex-col justify-between relative shadow-xl">
+            <div>
+              <div class="flex items-center space-x-1 mb-4 text-gold-400">
+                <span class="text-lg">★</span><span class="text-lg">★</span><span class="text-lg">★</span><span class="text-lg">★</span><span class="text-lg">★</span>
+              </div>
+              <p class="font-sans text-xs md:text-sm text-gray-300 leading-relaxed font-light italic mb-6">
+                "We had a marvelous family dinner. The cabins are perfect for privacy, and the chocolate melting orb dessert is a masterpiece! Definitely Malda's premium dining landmark."
+              </p>
+            </div>
+            <div class="border-t border-gray-900/80 pt-4 flex items-center space-x-3">
+              <div class="w-9 h-9 rounded-full bg-gold-500/10 border border-gold-500/20 flex items-center justify-center font-serif text-sm font-bold text-gold-gradient">
+                R
+              </div>
+              <div>
+                <span class="block text-xs font-serif font-bold text-white tracking-wide">Rohan Das</span>
+                <span class="text-[9px] tracking-widest text-gold-500/70 uppercase">Epicurean</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+         7. WHATSAPP SECTION
+         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+    <section id="whatsapp" class="py-24 px-6 relative">
+      <div class="max-w-4xl mx-auto reveal reveal-fade-up">
+        
+        <!-- Glassmorphic Card container with thin golden border -->
+        <div class="glass-panel p-8 md:p-12 rounded-2xl border border-gold-500/15 shadow-2xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-8 sweep-container">
+          
+          <div class="text-center md:text-left space-y-3">
+            <!-- Glow background spotlight inside card -->
+            <div class="absolute -top-12 -left-12 w-32 h-32 rounded-full bg-emerald-500/10 blur-xl pointer-events-none"></div>
+            
+            <div class="flex items-center justify-center md:justify-start space-x-2 text-gold-400">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+              <span class="text-[10px] tracking-[0.3em] uppercase font-bold">INSTANT HOSPITALITY CHAT</span>
+            </div>
+            
+            <h3 class="font-serif text-2xl md:text-3xl font-medium text-white tracking-wide">
+              Need Help?
+            </h3>
+            
+            <p class="font-sans text-xs md:text-sm text-gray-300 font-light max-w-md leading-relaxed">
+              Have questions regarding recipes, allergies, custom seating, or want to reserve a table for special celebrations? Chat with us instantly on WhatsApp.
+            </p>
+          </div>
+
+          <!-- Premium Pulsing WhatsApp Button -->
+          <div class="shrink-0 w-full md:w-auto">
+            <a href="https://wa.me/918101451153" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-ripple block w-full md:w-auto py-4 px-8 bg-emerald-600 hover:bg-emerald-500 text-white font-sans text-xs tracking-[0.18em] font-bold rounded-full shadow-[0_10px_25px_rgba(16,185,129,0.3)] hover:shadow-[0_15px_35px_rgba(16,185,129,0.5)] transition-all duration-300 hover:scale-103 uppercase flex items-center justify-center space-x-2.5 pulse-whatsapp">
+              <!-- WhatsApp Icon inline -->
+              <svg class="w-4.5 h-4.5 fill-current" viewBox="0 0 24 24">
+                <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.333 4.993L2 22l5.13-1.347a9.941 9.941 0 004.881 1.279h.005c5.505 0 9.988-4.478 9.99-9.985 0-2.671-1.04-5.18-2.93-7.071A9.92 9.92 0 0012.012 2zm5.727 14.07c-.314.888-1.543 1.634-2.126 1.716-.54.077-1.244.116-2.023-.135a9.387 9.387 0 01-3.83-2.316 10.372 10.372 0 01-2.522-3.88c-.37-.98-.063-1.513.23-1.854.218-.25.485-.58.728-.871.243-.29.324-.484.486-.807.162-.322.08-.604-.04-.846-.12-.242-.97-2.338-1.33-3.21-.35-.843-.706-.729-.97-.743-.25-.013-.538-.016-.826-.016-.289 0-.756.108-1.15.538-.396.43-1.512 1.478-1.512 3.601 0 2.124 1.546 4.175 1.76 4.464.217.29 3.04 4.643 7.366 6.512 1.03.444 1.834.71 2.46.91.1.031.198.05.295.064.715.105 1.432.073 2.106-.027.756-.113 1.543-.63 1.76-1.21.216-.58.216-1.077.15-1.185-.065-.108-.242-.172-.512-.307z"/>
+              </svg>
+              <span>Instant Chat Help</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+         8. CONTACT SECTION
+         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+    <section id="contact" class="py-24 px-6 md:px-12 max-w-7xl mx-auto relative">
+      <div class="glow-line-horizontal mb-16"></div>
+
+      <!-- Section Header -->
+      <div class="text-center mb-16 reveal reveal-fade-up">
+        <span class="font-sans text-[10px] text-gold-500 tracking-[0.4em] uppercase block mb-3 font-semibold">LOCATION & CONTACT</span>
+        <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl font-extrabold text-gold-gradient tracking-wide italic drop-shadow-[0_4px_20px_rgba(197,160,89,0.3)]">Connect With Us</h2>
+        <div class="w-16 h-[1.5px] bg-gold-500 mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 bg-black/40 border border-gold-500/10 p-8 md:p-12 rounded-3xl shadow-[0_20px_50px_rgba(197,160,89,0.15)] backdrop-blur-md relative overflow-hidden">
+        <!-- Inside glow element -->
+        <div class="absolute -top-24 -right-24 w-[350px] h-[350px] rounded-full bg-gold-500/10 blur-[100px] pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-[350px] h-[350px] rounded-full bg-luxury-red/10 blur-[100px] pointer-events-none"></div>
+        
+        <!-- Left Side: Address details -->
+        <div class="lg:col-span-6 space-y-8 reveal reveal-fade-left">
+          
+          <div class="space-y-3">
+            <span class="inline-flex items-center space-x-2 bg-gold-500/10 border border-gold-500/20 px-3.5 py-1 rounded-full text-[9px] font-mono tracking-widest text-gold-400 uppercase">
+              ESTABLISHED IN MALDA
+            </span>
+            <h3 class="font-serif text-3xl md:text-4xl font-extrabold text-gold-gradient tracking-wide uppercase italic">THE OLD GALLARY</h3>
+            <p class="font-sans text-xs text-gold-400 tracking-[0.3em] uppercase font-light">RESTRO CAFE</p>
+          </div>
+          
+          <div class="w-20 h-[2px] bg-gradient-to-r from-gold-500 to-transparent"></div>
+
+          <!-- Contact items list -->
+          <div class="space-y-6 pt-2 text-sm font-light">
+            
+            <!-- Phone contact item -->
+            <div class="flex items-start space-x-4 p-4 rounded-xl bg-black/30 border border-gold-500/5 hover:border-gold-500/20 transition-all duration-300">
+              <div class="w-11 h-11 shrink-0 rounded-full border border-gold-500/20 bg-black/50 flex items-center justify-center text-gold-400 shadow-[0_0_10px_rgba(197,160,89,0.1)]">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.824-1.145-5.12-3.44-6.265-6.265l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+                </svg>
+              </div>
+              <div class="space-y-1">
+                <span class="block text-[10px] text-gold-500 uppercase tracking-widest font-semibold font-mono">Phone Reservation</span>
+                <a href="tel:08101451153" class="block text-lg text-white font-mono font-bold hover:text-gold-400 transition-colors">08101451153</a>
+              </div>
+            </div>
+
+            <!-- WhatsApp contact item -->
+            <div class="flex items-start space-x-4 p-4 rounded-xl bg-black/30 border border-gold-500/5 hover:border-gold-500/20 transition-all duration-300">
+              <div class="w-11 h-11 shrink-0 rounded-full border border-gold-500/20 bg-black/50 flex items-center justify-center text-emerald-400">
+                <svg class="w-4.5 h-4.5 fill-current" viewBox="0 0 24 24">
+                  <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.333 4.993L2 22l5.13-1.347a9.941 9.941 0 004.881 1.279h.005c5.505 0 9.988-4.478 9.99-9.985 0-2.671-1.04-5.18-2.93-7.071A9.92 9.92 0 0012.012 2zm5.727 14.07c-.314.888-1.543 1.634-2.126 1.716-.54.077-1.244.116-2.023-.135a9.387 9.387 0 01-3.83-2.316 10.372 10.372 0 01-2.522-3.88c-.37-.98-.063-1.513.23-1.854.218-.25.485-.58.728-.871.243-.29.324-.484.486-.807.162-.322.08-.604-.04-.846-.12-.242-.97-2.338-1.33-3.21-.35-.843-.706-.729-.97-.743-.25-.013-.538-.016-.826-.016-.289 0-.756.108-1.15.538-.396.43-1.512 1.478-1.512 3.601 0 2.124 1.546 4.175 1.76 4.464.217.29 3.04 4.643 7.366 6.512 1.03.444 1.834.71 2.46.91.1.031.198.05.295.064.715.105 1.432.073 2.106-.027.756-.113 1.543-.63 1.76-1.21.216-.58.216-1.077.15-1.185-.065-.108-.242-.172-.512-.307z"/>
+                </svg>
+              </div>
+              <div class="space-y-1">
+                <span class="block text-[10px] text-gold-500 uppercase tracking-widest font-semibold font-mono">WhatsApp Chat Support</span>
+                <a href="https://wa.me/918101451153" target="_blank" rel="noopener noreferrer" class="block text-lg text-white font-mono font-bold hover:text-gold-400 transition-colors">08101451153</a>
+              </div>
+            </div>
+
+            <!-- Address contact item -->
+            <div class="flex items-start space-x-4 p-4 rounded-xl bg-black/30 border border-gold-500/5 hover:border-gold-500/20 transition-all duration-300">
+              <div class="w-10 h-10 shrink-0 rounded-full border border-gold-500/20 bg-black/50 flex items-center justify-center text-gold-400">
+                <svg class="w-4.5 h-4.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25s-7.5-4.108-7.5-11.25V9a7.5 7.5 0 0115 0v1.5z"/>
+                </svg>
+              </div>
+              <div class="space-y-1">
+                <span class="block text-[10px] text-gold-500 uppercase tracking-widest font-semibold font-mono">Our Location Address</span>
+                <span class="block text-sm text-gray-300 leading-relaxed font-medium">
+                  Kanir More, Sarbamangala Pally, Malda, West Bengal 732101
+                </span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right Side: Action Trigger Grid with Glass Buttons -->
+        <div class="lg:col-span-6 flex flex-col justify-center space-y-4 reveal reveal-fade-right">
+          
+          <div class="mb-2">
+            <span class="text-[9px] font-mono tracking-[0.3em] text-gold-500 uppercase block mb-1">IMMEDIATE CONNECTIVITY</span>
+            <h4 class="font-serif text-xl font-black text-white tracking-wide uppercase italic">Table-Side Quick Actions</h4>
+          </div>
+
+          <!-- Call Button -->
+          <a href="tel:08101451153" class="btn-ripple flex items-center justify-between p-5 rounded-2xl border-2 border-gold-500/15 hover:border-gold-500/40 bg-gradient-to-r from-black/80 to-gold-950/20 hover:from-gold-950/20 hover:to-black/80 transition-all duration-300 group shadow-lg shadow-gold-500/5 hover:shadow-gold-500/15">
+            <div class="flex items-center space-x-4">
+              <div class="w-12 h-12 rounded-full border border-gold-500/25 bg-gold-500/10 flex items-center justify-center text-gold-400 group-hover:scale-105 group-hover:bg-gold-500/20 transition-all shadow-[0_0_15px_rgba(197,160,89,0.15)]">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+              </div>
+              <div class="text-left">
+                <span class="block text-sm font-bold text-white tracking-widest uppercase font-sans">Call Table Now</span>
+                <span class="text-[10px] text-gold-400 uppercase tracking-widest font-mono">Direct phone line reservations</span>
+              </div>
+            </div>
+            <span class="text-gold-400 text-xl font-bold transition-transform group-hover:translate-x-1.5 duration-300">→</span>
+          </a>
+
+          <!-- Google Maps Button -->
+          <a href="https://maps.google.com/?q=The+Old+Gallery+Restro+Cafe+Kanir+More+Malda+Sarbamangala+Pally" 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="btn-ripple flex items-center justify-between p-5 rounded-2xl border-2 border-gold-500/15 hover:border-gold-500/40 bg-gradient-to-r from-black/80 to-gold-950/20 hover:from-gold-950/20 hover:to-black/80 transition-all duration-300 group shadow-lg shadow-gold-500/5 hover:shadow-gold-500/15">
+            <div class="flex items-center space-x-4">
+              <div class="w-12 h-12 rounded-full border border-gold-500/25 bg-gold-500/10 flex items-center justify-center text-gold-400 group-hover:scale-105 group-hover:bg-gold-500/20 transition-all shadow-[0_0_15px_rgba(197,160,89,0.15)]">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+              <div class="text-left">
+                <span class="block text-sm font-bold text-white tracking-widest uppercase font-sans">Open Google Maps</span>
+                <span class="text-[10px] text-gray-400 uppercase tracking-widest font-mono">Get direct turn-by-turn routes</span>
+              </div>
+            </div>
+            <span class="text-gold-400 text-xl font-bold transition-transform group-hover:translate-x-1.5 duration-300">→</span>
+          </a>
+
+          <!-- WhatsApp Chat Button -->
+          <a href="https://wa.me/918101451153" 
+             target="_blank" 
+             rel="noopener noreferrer" 
+             class="btn-ripple flex items-center justify-between p-5 rounded-2xl border-2 border-emerald-500/15 hover:border-emerald-500/40 bg-gradient-to-r from-black/80 to-emerald-950/20 hover:from-emerald-950/20 hover:to-black/80 transition-all duration-300 group shadow-lg shadow-emerald-500/5 hover:shadow-emerald-500/15">
+            <div class="flex items-center space-x-4">
+              <div class="w-12 h-12 rounded-full border border-emerald-500/25 bg-emerald-500/10 flex items-center justify-center text-emerald-400 group-hover:scale-105 group-hover:bg-emerald-500/20 transition-all shadow-[0_0_15px_rgba(16,185,129,0.15)]">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.333 4.993L2 22l5.13-1.347a9.941 9.941 0 004.881 1.279h.005c5.505 0 9.988-4.478 9.99-9.985 0-2.671-1.04-5.18-2.93-7.071A9.92 9.92 0 0012.012 2zm5.727 14.07c-.314.888-1.543 1.634-2.126 1.716-.54.077-1.244.116-2.023-.135a9.387 9.387 0 01-3.83-2.316 10.372 10.372 0 01-2.522-3.88c-.37-.98-.063-1.513.23-1.854.218-.25.485-.58.728-.871.243-.29.324-.484.486-.807.162-.322.08-.604-.04-.846-.12-.242-.97-2.338-1.33-3.21-.35-.843-.706-.729-.97-.743-.25-.013-.538-.016-.826-.016-.289 0-.756.108-1.15.538-.396.43-1.512 1.478-1.512 3.601 0 2.124 1.546 4.175 1.76 4.464.217.29 3.04 4.643 7.366 6.512 1.03.444 1.834.71 2.46.91.1.031.198.05.295.064.715.105 1.432.073 2.106-.027.756-.113 1.543-.63 1.76-1.21.216-.58.216-1.077.15-1.185-.065-.108-.242-.172-.512-.307z"/>
+                </svg>
+              </div>
+              <div class="text-left">
+                <span class="block text-sm font-bold text-white tracking-widest uppercase font-sans">Instant WhatsApp Chat</span>
+                <span class="text-[10px] text-emerald-400 uppercase tracking-widest font-mono">Talk to our front-desk in real-time</span>
+              </div>
+            </div>
+            <span class="text-emerald-400 text-xl font-bold transition-transform group-hover:translate-x-1.5 duration-300">→</span>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+         9. FOOTER SECTION
+         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+    <footer class="bg-black py-16 px-6 relative border-t border-gold-500/10">
+      
+      <!-- Ambient light shimmer top of footer -->
+      <div class="absolute top-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-gold-500/25 to-transparent"></div>
+
+      <div class="max-w-7xl mx-auto flex flex-col items-center space-y-8 text-center">
+        
+        <!-- Logo/Emblem in footer -->
+        <div class="w-12 h-12 rounded-full border border-gold-500/20 bg-luxury-dark flex items-center justify-center shadow-[0_0_15px_rgba(197,160,89,0.1)] overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/d/1nF6bEuXnM0KMETB8rtLQ4JCuYJ6nwsja" alt="The Old Gallery Logo" class="w-full h-full object-cover rounded-full" referrerPolicy="no-referrer" />
+        </div>
+
+        <div class="space-y-2">
+          <h3 class="font-serif text-lg font-bold tracking-[0.25em] text-gold-gradient uppercase">THE OLD GALLERY RESTRO CAFE</h3>
+          <p class="font-sans text-[10px] text-gray-400 uppercase tracking-[0.3em] font-light">Kanir More, Sarbamangala Pally, Malda, West Bengal 732101</p>
+          <p class="font-mono text-[10px] text-gold-400 uppercase tracking-[0.2em] font-medium pt-1">Open Daily: 12:00 PM TO 10:00 PM</p>
+        </div>
+
+        <!-- Social Icons Placeholders -->
+        <div class="flex items-center space-x-6 text-gray-500 pt-2">
+          <a href="#" class="hover:text-gold-400 transition-colors">
+            <!-- FB icon inline -->
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+          </a>
+          <a href="#" class="hover:text-gold-400 transition-colors">
+            <!-- IG icon inline -->
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" class="hover:text-gold-400 transition-colors">
+            <!-- YT icon inline -->
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.163s-.233-1.64-.945-2.364c-.904-.947-1.917-.952-2.383-1.007C16.837 2.5 12 2.5 12 2.5s-4.837 0-8.17.292c-.466.055-1.479.06-2.383 1.007-.712.724-.945 2.364-.945 2.364S0 8.125 0 10.086v1.828c0 1.96.252 3.923.252 3.923s.233 1.64.945 2.364c.904.947 2.012.917 2.52 1.012 1.91.182 7.828.239 8.283.24 3.337 0 8.17-.293 8.17-.293s1.013-.005 1.917-.953c.712-.724.945-2.364.945-2.364s.252-1.96.252-3.923v-1.828c0-1.96-.252-3.923-.252-3.923zm-14.16 8.528V9.309l6.505 3.333-6.505 3.049z"/></svg>
+          </a>
+        </div>
+
+        <div class="w-16 h-[0.5px] bg-gray-900"></div>
+
+        <div class="text-[10px] tracking-widest text-gray-600 space-y-1">
+          <p>© 2026 THE OLD GALLARY RESTRO CAFE. All Rights Reserved.</p>
+          <p class="font-serif">Designed for Unrivalled Sensory Excellence</p>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+         FLOATING ACTION TRIGGERS (Scroll to Top)
+         ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 z-30 w-11 h-11 rounded-full bg-black/60 backdrop-blur-md border border-gold-500/20 text-gold-400 flex items-center justify-center opacity-0 translate-y-10 pointer-events-none hover:border-gold-500/60 shadow-[0_4px_15px_rgba(0,0,0,0.5)] hover:scale-105 transition-all duration-500 cursor-pointer group">
+      <svg class="w-5 h-5 transform group-hover:-translate-y-0.5 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5"/>
+      </svg>
+    </button>
+
+
+
+    <!-- Core Script loaded via ESM standard entry point -->
+    <script type="module" src="/src/script.js"></script>
+  </body>
+</html>
